@@ -2,5 +2,17 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>Sea-Shell/seashell-configs//renovate/renovate"
+  ],
+  "packageRules": [
+    {
+      "description": "Keep TypeScript within the typescript-eslint peer range until the parser supports a newer compiler",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "typescript"
+      ],
+      "allowedVersions": "<6.1.0"
+    }
   ]
 }
